@@ -11,7 +11,7 @@
     "new-post": "tsx scripts/new-post.ts"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.0",
+    "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.6",
     "astro": "^6.4.2"
   },
